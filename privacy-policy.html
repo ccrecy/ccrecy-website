@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ccrecy Privacy Policy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="./index.html">
+          <img src="./assets/logo.png" alt="Ccrecy logo" class="brand-mark" />
+          <span class="brand-wordmark">Ccrecy</span>
+        </a>
+        <a class="button button-small button-secondary" href="./index.html">Back to Website</a>
+      </header>
+
+      <main>
+        <section class="section reveal is-visible">
+          <div class="section-heading">
+            <div class="eyebrow">Privacy Policy</div>
+            <h1 style="font-size: clamp(2.4rem, 8vw, 4.2rem); max-width: none;">Privacy without cloud collection.</h1>
+            <p>
+              Ccrecy is built to minimize data exposure by design. The app is intended to keep vault data on your device and avoid unnecessary transfer to external services.
+            </p>
+          </div>
+          <div class="feature-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+            <article class="feature-card">
+              <h3>What Ccrecy stores</h3>
+              <p>Vault content such as logins, cards, banking details, secure notes, documents, and media selected by you for storage in the app.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Where it is stored</h3>
+              <p>Vault data is stored locally on your device and protected with AES-256 encryption, with master-password hardening based on PBKDF2.</p>
+            </article>
+            <article class="feature-card">
+              <h3>When data moves</h3>
+              <p>Data only leaves the device when you explicitly export an encrypted backup or use local sync between devices on the same network.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal is-visible">
+          <div class="story-grid" style="grid-template-columns: 1fr;">
+            <div class="story-panel">
+              <p class="panel-label">Key points</p>
+              <ul class="vault-list">
+                <li>No cloud account is required to use the app.</li>
+                <li>Biometric authentication relies on device capabilities and does not require Ccrecy to store biometric templates.</li>
+                <li>Screenshot protection, clipboard auto-clear, and local-only workflows are used to reduce accidental exposure.</li>
+                <li>Support contact is available at support@ccrecy.com for privacy-related questions.</li>
+              </ul>
+            </div>
+            <div class="story-panel story-panel-dark">
+              <p class="panel-label">Important note</p>
+              <p>
+                This page summarizes the privacy posture reflected in the current app implementation. If you plan to publish this website publicly, align this page with your official legal text before deployment.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <span class="brand-wordmark">Ccrecy</span>
+          <p>Questions about privacy? Email support@ccrecy.com.</p>
+        </div>
+        <div class="footer-meta">© <span id="year"></span> Ccrecy</div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

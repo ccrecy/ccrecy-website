@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ccrecy is a private, offline-first mobile vault for passwords, cards, banking details, documents, photos, and recovery data."
+    />
+    <title>Ccrecy | Private By Default</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Ccrecy home">
+          <img src="./assets/logo.png" alt="Ccrecy logo" class="brand-mark" />
+          <span class="brand-wordmark">Ccrecy</span>
+        </a>
+        <nav class="topnav" aria-label="Primary navigation">
+          <a href="#availability">Availability</a>
+          <a href="#features">Features</a>
+          <a href="#showcase">Showcase</a>
+          <a href="#security">Security</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="button button-small button-ghost" href="mailto:support@ccrecy.com?subject=Ccrecy%20Website%20Inquiry">Contact</a>
+      </header>
+
+      <main id="home">
+        <section class="hero section">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">Offline-first password manager and secure vault</div>
+            <h1>
+              The elegant vault for people who want their secrets to stay
+              off the internet.
+            </h1>
+            <p class="hero-lead">
+              Ccrecy helps you protect passwords, cards, banking details,
+              documents, crypto notes, and sensitive photos with on-device
+              encryption, biometric access, stealth modes, local sync, and
+              recovery controls built for real-world privacy.
+            </p>
+            <div class="launch-pill" aria-label="Current launch status">
+              <strong>Launch status</strong>
+              <span>Google Play production review in progress. App Store coming soon.</span>
+            </div>
+            <div class="hero-actions">
+              <a class="button button-primary" href="mailto:support@ccrecy.com?subject=Request%20Ccrecy%20Access">Request Access</a>
+              <a class="button button-secondary" href="#showcase">See Product</a>
+            </div>
+            <div class="hero-metrics" aria-label="Product highlights">
+              <article>
+                <strong>100%</strong>
+                <span>offline by design</span>
+              </article>
+              <article>
+                <strong>AES-256</strong>
+                <span>vault encryption</span>
+              </article>
+              <article>
+                <strong>PBKDF2</strong>
+                <span>password hardening</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-stage reveal reveal-delay-1" aria-label="App preview collage">
+            <div class="signal-card signal-card-top">
+              <span>Stealth mode</span>
+              <strong>Hide the vault in plain sight</strong>
+            </div>
+            <div class="signal-card signal-card-bottom">
+              <span>Local sync</span>
+              <strong>Encrypted transfer on the same network</strong>
+            </div>
+
+            <div class="device device-main tilt-card">
+              <img src="./assets/dashboard.png" alt="Ccrecy dashboard screen" />
+            </div>
+            <div class="device device-side device-security tilt-card">
+              <img src="./assets/security-settings.png" alt="Ccrecy security settings screen" />
+            </div>
+            <div class="device device-side device-stealth tilt-card">
+              <img src="./assets/stealth-mode.png" alt="Ccrecy stealth mode screen" />
+            </div>
+          </div>
+        </section>
+
+        <section class="trust-strip section reveal">
+          <div class="trust-item">
+            <span class="trust-kicker">No cloud dependency</span>
+            <p>Your vault stays on your device unless you explicitly export or sync it locally.</p>
+          </div>
+          <div class="trust-item">
+            <span class="trust-kicker">Layered protection</span>
+            <p>Biometrics, brute-force defense, screenshot blocking, and clipboard auto-clear work together.</p>
+          </div>
+          <div class="trust-item">
+            <span class="trust-kicker">Recovery without backdoors</span>
+            <p>Use the master password or your 24-word recovery key. No password-reset emails. No hidden access.</p>
+          </div>
+        </section>
+
+        <section class="section availability-section reveal" id="availability">
+          <div class="section-heading">
+            <div class="eyebrow">Availability</div>
+            <h2>Release status, exactly as it stands today.</h2>
+            <p>
+              The Android release is currently in Google Play production review and should be ready for production once approval completes. The iPhone release has not entered App Store review yet, so the iOS listing is still coming soon.
+            </p>
+          </div>
+
+          <div class="availability-grid">
+            <article class="availability-card availability-card-live">
+              <span class="availability-label">Google Play</span>
+              <h3>Production review in progress</h3>
+              <p>The Android app is already with Google Play for production review. Release can proceed once Google approves the submission.</p>
+            </article>
+            <article class="availability-card">
+              <span class="availability-label">App Store</span>
+              <h3>Coming soon</h3>
+              <p>The iOS App Store process has not started yet. The website now reflects that clearly instead of implying current iPhone availability.</p>
+            </article>
+            <article class="availability-card">
+              <span class="availability-label">Legal</span>
+              <h3>Official pages are live</h3>
+              <p>Privacy policy and terms now point to the production legal domain at legal.ccrecy.com.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="story-grid section">
+          <div class="story-panel story-panel-dark reveal">
+            <p class="panel-label">Why Ccrecy</p>
+            <h2>Most security apps ask you to trust their servers.</h2>
+            <p>
+              Ccrecy takes the opposite position: your most sensitive data should
+              remain under your control. That means local storage, encrypted
+              backups, peer-to-peer transfer on your own network, and app-level
+              disguises for moments when privacy is social, not just technical.
+            </p>
+          </div>
+          <div class="story-panel reveal reveal-delay-1">
+            <p class="panel-label">What you can lock down</p>
+            <ul class="vault-list">
+              <li>Passwords and login credentials</li>
+              <li>Cards and banking information</li>
+              <li>Crypto references and secure notes</li>
+              <li>IDs, contracts, and important documents</li>
+              <li>Private media and photo vault content</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section" id="features">
+          <div class="section-heading reveal">
+            <div class="eyebrow">Feature architecture</div>
+            <h2>Designed for privacy-conscious people who still need speed.</h2>
+            <p>
+              Every major workflow in Ccrecy is shaped around a simple rule:
+              security should not force you into friction every time you need your own data.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <span class="feature-icon">01</span>
+              <h3>Offline-first vault</h3>
+              <p>Passwords, cards, banking details, notes, documents, and photos remain stored locally with encrypted payloads.</p>
+            </article>
+            <article class="feature-card reveal reveal-delay-1">
+              <span class="feature-icon">02</span>
+              <h3>Biometric access</h3>
+              <p>Unlock with fingerprint or face authentication while keeping the master password as the security anchor.</p>
+            </article>
+            <article class="feature-card reveal reveal-delay-2">
+              <span class="feature-icon">03</span>
+              <h3>Stealth and decoy modes</h3>
+              <p>Disguise the app as a normal utility and keep a believable decoy vault for high-pressure scenarios.</p>
+            </article>
+            <article class="feature-card reveal">
+              <span class="feature-icon">04</span>
+              <h3>Local encrypted sync</h3>
+              <p>Move vault data between devices on the same Wi-Fi network with encrypted, peer-to-peer transfer and no cloud relay.</p>
+            </article>
+            <article class="feature-card reveal reveal-delay-1">
+              <span class="feature-icon">05</span>
+              <h3>Operational safety controls</h3>
+              <p>Auto-lock, clipboard clearing, screenshot prevention, and failed-attempt wipe rules reduce accidental exposure.</p>
+            </article>
+            <article class="feature-card reveal reveal-delay-2">
+              <span class="feature-icon">06</span>
+              <h3>Backup and recovery</h3>
+              <p>Export encrypted backups and recover access with the 24-word recovery key if the master password is lost.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section workflow-band" id="security">
+          <div class="section-heading reveal">
+            <div class="eyebrow">Security posture</div>
+            <h2>Strong enough for sensitive data. Clear enough for daily use.</h2>
+          </div>
+
+          <div class="workflow-grid">
+            <article class="workflow-card reveal">
+              <span>1</span>
+              <h3>Create your vault</h3>
+              <p>Set a master password, receive a 24-word recovery key, and add the sensitive information you actually need to carry.</p>
+            </article>
+            <article class="workflow-card reveal reveal-delay-1">
+              <span>2</span>
+              <h3>Harden access</h3>
+              <p>Enable biometrics, tune auto-lock, require password confirmation for sensitive actions, and raise your security score.</p>
+            </article>
+            <article class="workflow-card reveal reveal-delay-2">
+              <span>3</span>
+              <h3>Control your footprint</h3>
+              <p>Use stealth mode, decoy vaults, dead man’s switch behavior, and encrypted local sync when privacy needs to extend beyond the screen.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section showcase" id="showcase">
+          <div class="section-heading reveal">
+            <div class="eyebrow">Product showcase</div>
+            <h2>A security product that still feels polished in the hand.</h2>
+          </div>
+
+          <div class="showcase-grid">
+            <figure class="showcase-card showcase-card-large reveal">
+              <img src="./assets/dashboard.png" alt="Dashboard with vault categories" />
+              <figcaption>
+                <strong>Dashboard overview</strong>
+                <span>See core categories, security status, and quick actions immediately.</span>
+              </figcaption>
+            </figure>
+            <figure class="showcase-card reveal reveal-delay-1">
+              <img src="./assets/security-settings.png" alt="Security settings with protective controls" />
+              <figcaption>
+                <strong>Advanced security controls</strong>
+                <span>Biometrics, auto-lock, encrypted backup, import/export, and data wipe options.</span>
+              </figcaption>
+            </figure>
+            <figure class="showcase-card reveal reveal-delay-2">
+              <img src="./assets/stealth-mode.png" alt="Stealth mode selection screen" />
+              <figcaption>
+                <strong>Stealth mode selection</strong>
+                <span>Disguise the app as another everyday utility when discretion matters.</span>
+              </figcaption>
+            </figure>
+            <figure class="showcase-card reveal">
+              <img src="./assets/decoy-vault.png" alt="Decoy vault screen with fake data" />
+              <figcaption>
+                <strong>Decoy vault</strong>
+                <span>Present a separate vault experience without exposing the real one.</span>
+              </figcaption>
+            </figure>
+            <figure class="showcase-card reveal reveal-delay-1">
+              <img src="./assets/document-vault.png" alt="Document vault screen for secure files" />
+              <figcaption>
+                <strong>Document vault</strong>
+                <span>Keep IDs, contracts, statements, and other sensitive files encrypted and close.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section compare-strip reveal">
+          <div>
+            <div class="eyebrow">What stands out</div>
+            <h2>Ccrecy is not trying to be another cloud vault.</h2>
+          </div>
+          <div class="compare-points">
+            <article>
+              <strong>Privacy-first architecture</strong>
+              <p>No server account is required to start protecting your data.</p>
+            </article>
+            <article>
+              <strong>Socially aware security</strong>
+              <p>Stealth mode and decoy access address real-world pressure, not just technical threat models.</p>
+            </article>
+            <article>
+              <strong>Portable ownership</strong>
+              <p>Use encrypted backup and local sync when you need to move data without surrendering control.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section faq-section" id="faq">
+          <div class="section-heading reveal">
+            <div class="eyebrow">FAQ</div>
+            <h2>Questions serious users usually ask first.</h2>
+          </div>
+          <div class="faq-list">
+            <article class="faq-item reveal">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>Is Ccrecy cloud-based?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>No. The app is designed to keep vault data on-device. Data only moves when you export an encrypted backup or use local device-to-device sync.</p>
+              </div>
+            </article>
+            <article class="faq-item reveal reveal-delay-1">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>What can I store inside the vault?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>You can store logins, passwords, card details, banking information, secure notes, crypto references, documents, and selected private media.</p>
+              </div>
+            </article>
+            <article class="faq-item reveal reveal-delay-2">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>How do I recover access if I forget the master password?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Ccrecy provides a 24-word recovery key during onboarding. That recovery flow exists specifically so access can be restored without introducing developer-side backdoors.</p>
+              </div>
+            </article>
+            <article class="faq-item reveal">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>Can I transfer my vault to a new phone?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Yes. You can export an encrypted backup or use local sync between devices on the same network for direct transfer.</p>
+              </div>
+            </article>
+            <article class="faq-item reveal reveal-delay-1">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span>Does it support both iPhone and Android?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Yes. The product is built for both iOS and Android, with the same privacy-first model across platforms.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section cta-panel reveal" id="download">
+          <div>
+            <div class="eyebrow">Ready to evaluate Ccrecy?</div>
+            <h2>Bring your passwords and sensitive records back under your control.</h2>
+            <p>
+              Reach the Ccrecy team for access, launch timing, or deployment questions.
+              Android release timing now depends on Google Play approval, and iPhone availability will follow after the App Store process begins.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a class="button button-primary" href="mailto:support@ccrecy.com?subject=I%20want%20to%20use%20Ccrecy">Email the Team</a>
+            <a class="button button-secondary" href="https://legal.ccrecy.com/privacy-policy/" target="_blank" rel="noreferrer">Privacy Policy</a>
+            <a class="button button-secondary" href="https://legal.ccrecy.com/terms-and-conditions/" target="_blank" rel="noreferrer">Terms</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <span class="brand-wordmark">Ccrecy</span>
+          <p>Private by default. Professional by design.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#showcase">Showcase</a>
+          <a href="mailto:support@ccrecy.com">support@ccrecy.com</a>
+        </div>
+        <div class="footer-meta">© <span id="year"></span> Ccrecy</div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

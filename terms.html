@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ccrecy Terms</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="./index.html">
+          <img src="./assets/logo.png" alt="Ccrecy logo" class="brand-mark" />
+          <span class="brand-wordmark">Ccrecy</span>
+        </a>
+        <a class="button button-small button-secondary" href="./index.html">Back to Website</a>
+      </header>
+
+      <main>
+        <section class="section reveal is-visible">
+          <div class="section-heading">
+            <div class="eyebrow">Terms</div>
+            <h1 style="font-size: clamp(2.4rem, 8vw, 4.2rem); max-width: none;">Use of the Ccrecy app and website.</h1>
+            <p>
+              These terms provide a lightweight usage summary for the website prototype created in this workspace. Replace or expand them with formal legal text before public launch.
+            </p>
+          </div>
+          <div class="feature-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+            <article class="feature-card">
+              <h3>User responsibility</h3>
+              <p>You are responsible for safeguarding your master password, device security, and any exported backups or recovery material.</p>
+            </article>
+            <article class="feature-card">
+              <h3>No guarantee of recovery</h3>
+              <p>If both the master password and the 24-word recovery key are lost, vault data may become permanently inaccessible by design.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Support channel</h3>
+              <p>For product questions, launch inquiries, or support, contact support@ccrecy.com.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal is-visible">
+          <div class="story-grid" style="grid-template-columns: 1fr;">
+            <div class="story-panel story-panel-dark">
+              <p class="panel-label">Operational understanding</p>
+              <p>
+                Ccrecy emphasizes privacy, local control, and user-managed recovery. That also means the product is intentionally resistant to centralized password reset or developer-side data access.
+              </p>
+            </div>
+            <div class="story-panel">
+              <p class="panel-label">Before public release</p>
+              <ul class="vault-list">
+                <li>Review the app’s official legal wording with counsel if needed.</li>
+                <li>Align website terms with store listing, privacy declarations, and support promises.</li>
+                <li>Publish final legal pages on the production domain used for the app launch.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <span class="brand-wordmark">Ccrecy</span>
+          <p>Private by default. Professional by design.</p>
+        </div>
+        <div class="footer-meta">© <span id="year"></span> Ccrecy</div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
