@@ -499,6 +499,18 @@ p {
   background: linear-gradient(180deg, rgba(0, 167, 163, 0.12), rgba(255, 255, 255, 0.7));
 }
 
+.availability-card a {
+  color: var(--accent-strong);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 2px;
+}
+
+.availability-card a:hover {
+  color: var(--accent);
+}
+
 .availability-label {
   display: inline-flex;
   margin-bottom: 16px;
